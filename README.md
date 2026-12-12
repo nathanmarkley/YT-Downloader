@@ -60,7 +60,7 @@ Works on **macOS** and **Windows**.
    python3 youtubedownloader.py
    ```
    Replace `~/Documents/YouTube-Downloader` with where you put the folder.
-   **Shortcut:** type `cd ` (with a space), drag the downloader folder from Finder into the Terminal window, and press Return. Terminal fills in the path for you.
+   **Shortcut:** type `cd ` (with a space), drag the youtube downloader folder from Finder into the Terminal window, and press Return. Terminal fills in the path for you.
 
 ## Setup on Windows
 
@@ -84,7 +84,7 @@ Works on **macOS** and **Windows**.
    py youtubedownloader.py
    ```
    Replace the path with where you put the folder.
-   **Shortcut:** open the downloader folder in File Explorer, click the address bar, type `cmd` and press Enter. A Command Prompt opens already in that folder, so you can just run `py youtubedownloader.py`.
+   **Shortcut:** open the youtube downloader folder in File Explorer, click the address bar, type `cmd` and press Enter. A Command Prompt opens already in that folder, so you can just run `py youtubedownloader.py`.
 
 ## How to use
 
